@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@layer base {
+  *, ::before, ::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  html, body, #root {
+    background-color: #0C0C0C;
+    color: #D7E2EA;
+    font-family: 'Kanit', sans-serif;
+    min-height: 100%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+  }
+  ::selection {
+    background-color: #FFFFFF;
+    color: #0C0C0C;
+  }
+}
+
+/* Pirata One Tattoo Typography - Razor Sharp, Crisp */
+.font-pirata {
+  font-family: 'Pirata One', cursive, serif;
+}
+
+.tattoo-pirata-title {
+  font-family: 'Pirata One', cursive, serif;
+  color: #FFFFFF;
+  letter-spacing: 0.05em;
+  text-shadow: none;
+  filter: none;
+}
+
+.tattoo-art-tag {
+  color: #94A3B8;
+  text-shadow: none;
+  filter: none;
+}
+
+.hero-heading {
+  color: #FFFFFF;
+  text-shadow: none;
+  filter: none;
+}
+
+/* Desktop scrollbar */
+@media (min-width: 769px) and (hover: hover) {
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #252830;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #39404E;
+  }
+}
+
+/* Completely remove visible scrollbars on mobile and touch devices for clean, intuitive touch scrolling */
+@media (max-width: 768px), (hover: none), (pointer: coarse) {
+  * {
+    -ms-overflow-style: none !important;
+    scrollbar-width: none !important;
+  }
+  *::-webkit-scrollbar {
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+    background: transparent !important;
+  }
+  *::-webkit-scrollbar-track {
+    display: none !important;
+    background: transparent !important;
+  }
+  *::-webkit-scrollbar-thumb {
+    display: none !important;
+    background: transparent !important;
+  }
+}
+
+/* Utility to completely hide scrollbar while allowing scrolling */
+.no-scrollbar,
+.scrollbar-none {
+  -ms-overflow-style: none !important;
+  scrollbar-width: none !important;
+}
+.no-scrollbar::-webkit-scrollbar,
+.scrollbar-none::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  background: transparent !important;
+}
+
+

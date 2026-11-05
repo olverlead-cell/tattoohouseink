@@ -1,0 +1,8 @@
+{
+  "name": "Remix pagina de tatuajes monolito",
+  "description": "Estudio profesional de tatuajes en Avenida Rancagua 0157, Providencia, Santiago, Chile. Darian, especialista en Realismo Black & Grey y Full Color.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
